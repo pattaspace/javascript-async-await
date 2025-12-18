@@ -33,3 +33,14 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+
+const getData = (data) =>{
+  console.log(data);
+  
+}
+
+  
+
+
+getJohnProfile().then(getData).then(getJohnOrders).then(getData)
+console.log('Loding...');

@@ -13,3 +13,9 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+const geterror = (err) =>{
+  console.log(err);
+  
+}
+
+getJohnProfile().catch(geterror)
